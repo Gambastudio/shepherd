@@ -15,7 +15,7 @@
       type: "sheep",
       kind: "light small",
       lane: 18,
-      width: 92,
+      width: 140,
       start: 108,
       distance: -136,
       delay: "-1s",
@@ -92,7 +92,7 @@
       type: "dog",
       kind: "dog",
       lane: 10,
-      width: 92,
+      width: 140,
       start: 122,
       distance: -150,
       delay: "-4s",
@@ -112,7 +112,7 @@
     <svg
       class="actor {actor.kind}"
       data-flock-actor={actor.type}
-      viewBox={actor.type === "dog" ? "0 0 96 58" : "0 0 150 96"}
+      viewBox={actor.type === "dog" ? "0 0 168 62" : "0 0 150 96"}
       style:--lane={`${actor.lane}px`}
       style:--start={`${actor.start}vw`}
       style:--distance={`${actor.distance}vw`}
@@ -124,15 +124,35 @@
       {#if actor.type === "dog"}
         <g class="sprite dog-sprite">
           <path
+            class="dog-line muzzle"
+            d="M3 15.5 C10 14 18 12.5 27 11.2 C30 10.7 33.5 10.5 36 11"
+          />
+          <path class="dog-line jaw" d="M3 15.5 L2.8 19.8 C8 21.2 14 21.6 20.5 22" />
+          <path
             class="dog-line body"
             data-dog-body
-            d="M19 37 C24 23 39 20 51 28 L70 26 C78 25 84 31 84 39"
+            d="M36 11 C40 12 42.5 14 44 17 C46.5 20.5 51 22 58 22 L126 22 C132 22 136 23 139 26"
           />
-          <path class="dog-line head" d="M20 37 L11 27 L20 19 L33 29" />
-          <path class="dog-line ear" d="M17 24 L13 12 L27 21" />
-          <path class="dog-line tail" d="M81 31 C91 24 94 16 91 8" />
-          <path class="dog-line legs" d="M38 35 L32 50 M60 34 L65 50" />
-          <circle class="dog-eye" cx="22" cy="27" r="2.4" />
+          <path
+            class="dog-line ear"
+            d="M30 11 C37 13 39.5 19.5 37.5 25.5 C36 30 31 31.5 28.5 28 C27 25.2 27.4 19 29.2 14.8"
+          />
+          <path
+            class="dog-line chest"
+            d="M20.5 22 C24.5 23.4 26 25.8 26 28.5 C26 31 25.5 33.5 27 36.5 C29.5 41 34 43.5 40 44"
+          />
+          <path
+            class="dog-line belly"
+            d="M40 44 L52 44 C64 43.6 80 41 94 38.5 C100 37.4 106 37 112 38.5"
+          />
+          <path class="dog-line legs front" d="M40.5 44 L40 55 L36.5 55 M51.5 44 L51.5 55 L48 55" />
+          <path
+            class="dog-line legs rear"
+            d="M118 40 L120 55 L116.5 55 M133 29 C136.5 37 135.5 48 131 55 L127.5 55"
+          />
+          <path class="dog-line tail" d="M139 26 C147 22 154 16 159 8" />
+          <circle class="dog-eye nose" cx="4.2" cy="16.4" r="1.5" />
+          <circle class="dog-eye" cx="16.5" cy="16.3" r="1.5" />
         </g>
       {:else}
         <g class="sprite sheep-sprite">
@@ -276,7 +296,7 @@
   .dog-line {
     fill: none;
     stroke: currentColor;
-    stroke-width: 4;
+    stroke-width: 3.4;
     stroke-linecap: round;
     stroke-linejoin: round;
   }
