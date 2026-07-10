@@ -1,5 +1,71 @@
 # Changelog
 
+## [1.43.0](https://github.com/erwins-enkel/shepherd/compare/v1.42.0...v1.43.0) (2026-07-10)
+
+
+### Features
+
+* add repo preview open mode ([#1534](https://github.com/erwins-enkel/shepherd/issues/1534)) ([423a8ab](https://github.com/erwins-enkel/shepherd/commit/423a8abb2f491f2ef1560f6cc88a8bc49dded326))
+* add stalled plan repair menu ([#1531](https://github.com/erwins-enkel/shepherd/issues/1531)) ([bd4a43b](https://github.com/erwins-enkel/shepherd/commit/bd4a43b4420f8ce5efd447cb92cc102ca807e429))
+* allow task file attachments ([#1487](https://github.com/erwins-enkel/shepherd/issues/1487)) ([45a71b5](https://github.com/erwins-enkel/shepherd/commit/45a71b54e0d48a312c6e44e52189582e0b6102dd))
+* **epic:** allow provider-aware child continuation ([#1498](https://github.com/erwins-enkel/shepherd/issues/1498)) ([3fe7517](https://github.com/erwins-enkel/shepherd/commit/3fe75178db3a3166e0635855f28cc623fe013ea2))
+* **herdr:** adopt native socket API behind HerdrDriver (opt-in reads, [#1529](https://github.com/erwins-enkel/shepherd/issues/1529)) ([#1554](https://github.com/erwins-enkel/shepherd/issues/1554)) ([3d49b8c](https://github.com/erwins-enkel/shepherd/commit/3d49b8ca99ed2b4135da06ce34d7b73bfdbc35f5))
+* **herdr:** port start/stop/relabel/closeTab over the socket ([#1553](https://github.com/erwins-enkel/shepherd/issues/1553)) ([#1568](https://github.com/erwins-enkel/shepherd/issues/1568)) ([f4f34cc](https://github.com/erwins-enkel/shepherd/commit/f4f34cc1345d7c7f6b8cec5a393710adbaae1f26))
+* **repo-switcher:** add "add to filter" to repo chip menu ([#1521](https://github.com/erwins-enkel/shepherd/issues/1521)) ([b2885da](https://github.com/erwins-enkel/shepherd/commit/b2885da43df896c9c29b8140ad0524fa20ccb3d0))
+* show session launch details in task tooltip ([#1501](https://github.com/erwins-enkel/shepherd/issues/1501)) ([21ba14a](https://github.com/erwins-enkel/shepherd/commit/21ba14af024fc7b60dbb0cc33456a215594a61a5))
+* **ui:** add opt-in setting to skip Up Next coding-CLI picker ([#1511](https://github.com/erwins-enkel/shepherd/issues/1511)) ([aec6236](https://github.com/erwins-enkel/shepherd/commit/aec6236124aaf0a2d71a48095ed7b2f4e3a4db19))
+* **ui:** add up next sorting ([#1495](https://github.com/erwins-enkel/shepherd/issues/1495)) ([c074f6c](https://github.com/erwins-enkel/shepherd/commit/c074f6c4cd427f92538e707f6cb5c419d48b19bb))
+* **ui:** compare coding cli capacity ([#1492](https://github.com/erwins-enkel/shepherd/issues/1492)) ([0edfbd3](https://github.com/erwins-enkel/shepherd/commit/0edfbd3fea78a37af38e80a2872462fbe632a3cf))
+* **viewport:** remove jump-to-latest key from mobile term controls ([#1515](https://github.com/erwins-enkel/shepherd/issues/1515)) ([2b855bc](https://github.com/erwins-enkel/shepherd/commit/2b855bcc78f970972331df5f177ae50092e69241))
+* **viewport:** single-tap title folds header on touch ([#1525](https://github.com/erwins-enkel/shepherd/issues/1525)) ([aafbc77](https://github.com/erwins-enkel/shepherd/commit/aafbc776194bcbca97385a602c37cf809f678c93))
+* **viewport:** single-tap title toggles git rail ([#1522](https://github.com/erwins-enkel/shepherd/issues/1522)) ([390a846](https://github.com/erwins-enkel/shepherd/commit/390a84630b40877f439827ff793f010d8273eb45))
+
+
+### Bug Fixes
+
+* **codex:** update via `codex update` so standalone installs upgrade ([#1560](https://github.com/erwins-enkel/shepherd/issues/1560)) ([#1565](https://github.com/erwins-enkel/shepherd/issues/1565)) ([ce29353](https://github.com/erwins-enkel/shepherd/commit/ce29353437120d7e354c0dd6311e1f9ebe4ffef9))
+* **diagnostics:** probe herdr server liveness, not just the binary ([#1559](https://github.com/erwins-enkel/shepherd/issues/1559)) ([#1562](https://github.com/erwins-enkel/shepherd/issues/1562)) ([5ce467c](https://github.com/erwins-enkel/shepherd/commit/5ce467c740ace3d9b6ee829801e6f8732705367f))
+* **doc-agent:** format docs with ignores off so PRs pass CI ([#1536](https://github.com/erwins-enkel/shepherd/issues/1536)) ([9c2ce27](https://github.com/erwins-enkel/shepherd/commit/9c2ce27e1b832c9bc764dc87562bc7d59e4f9799))
+* **drain:** let Codex epics bypass Claude usage hold ([#1535](https://github.com/erwins-enkel/shepherd/issues/1535)) ([5ba8301](https://github.com/erwins-enkel/shepherd/commit/5ba83012a7e1fd8af754522b93f91730e6a6d53c))
+* explain missing base refs on task create ([#1512](https://github.com/erwins-enkel/shepherd/issues/1512)) ([d942b88](https://github.com/erwins-enkel/shepherd/commit/d942b8861e44c0a25a326ea053f7a9e3593ab35f))
+* **git:** cache the git-rail's live PR fetch so the session card shows it ([#1585](https://github.com/erwins-enkel/shepherd/issues/1585)) ([0daa471](https://github.com/erwins-enkel/shepherd/commit/0daa47157ce3a4dd2501e5e7c10f325bbb478bc4))
+* **github:** flag codex PRs server-side off agentProvider ([#1518](https://github.com/erwins-enkel/shepherd/issues/1518)) ([ec955c8](https://github.com/erwins-enkel/shepherd/commit/ec955c8638a3b79dcb066229d0c8e342e5654400))
+* **github:** keep REST signals alive during GraphQL backoff ([#1500](https://github.com/erwins-enkel/shepherd/issues/1500)) ([bbeb7e6](https://github.com/erwins-enkel/shepherd/commit/bbeb7e6bed190873b2dcac1e0a86fbdd53b2fad5))
+* **herdr:** recover herdr server after Update Herd ([#1558](https://github.com/erwins-enkel/shepherd/issues/1558)) ([#1563](https://github.com/erwins-enkel/shepherd/issues/1563)) ([5f580aa](https://github.com/erwins-enkel/shepherd/commit/5f580aa1ddd81c8f284dcc3e326625b2bb64c76e))
+* **plan-gate:** surface unavailable plan artifacts ([#1494](https://github.com/erwins-enkel/shepherd/issues/1494)) ([cd6053a](https://github.com/erwins-enkel/shepherd/commit/cd6053a46a3d4f205e1f2f9a05c3424c336c5854))
+* **recap:** handle Codex archive empty diffs ([#1509](https://github.com/erwins-enkel/shepherd/issues/1509)) ([c049a03](https://github.com/erwins-enkel/shepherd/commit/c049a038f85d00101353ee61c1be26582ce7fa39))
+* **rework:** stop stalled/dismissed rework showing as REWORK RUNNING ([#1532](https://github.com/erwins-enkel/shepherd/issues/1532)) ([ca3e524](https://github.com/erwins-enkel/shepherd/commit/ca3e524315166b2e52cad8050e1636ec6d196645))
+* **site:** add OpenAI footer trademark attribution ([#1528](https://github.com/erwins-enkel/shepherd/issues/1528)) ([a9b8b46](https://github.com/erwins-enkel/shepherd/commit/a9b8b46898afb6aedba4b87119c8c63fc3809c2c))
+* **stepper:** explain the pipeline lamps on hover/focus and repair the legend ([#1587](https://github.com/erwins-enkel/shepherd/issues/1587)) ([151f540](https://github.com/erwins-enkel/shepherd/commit/151f54001ee3d8aec43469ffd8f8927eba88653f))
+* **triage:** skip triage bot for repo-privileged authors ([#1499](https://github.com/erwins-enkel/shepherd/issues/1499)) ([5ed8f49](https://github.com/erwins-enkel/shepherd/commit/5ed8f49ff9a887048473d250cfdf055e191ab310))
+* **ui:** avoid duplicate desktop session title ([#1488](https://github.com/erwins-enkel/shepherd/issues/1488)) ([21e0335](https://github.com/erwins-enkel/shepherd/commit/21e033572d87ae91a89e14953001587002323c9b))
+* **ui:** clarify new task attachment copy ([#1489](https://github.com/erwins-enkel/shepherd/issues/1489)) ([07c7ca9](https://github.com/erwins-enkel/shepherd/commit/07c7ca9d385d7995f0a640929d48838b5ce903fa))
+* **ui:** compact Up Next sort into icon menu, inline refresh ([#1516](https://github.com/erwins-enkel/shepherd/issues/1516)) ([bcba702](https://github.com/erwins-enkel/shepherd/commit/bcba702624b824410b4a0d3b1c5f5a31e7ce7018))
+* **ui:** distinguish phone back control from queue pager ([#1502](https://github.com/erwins-enkel/shepherd/issues/1502)) ([35ed3f4](https://github.com/erwins-enkel/shepherd/commit/35ed3f4ccb48670b30dee31d9385be4a1cceeab3))
+* **ui:** explain draft-mode sign-off ([#1530](https://github.com/erwins-enkel/shepherd/issues/1530)) ([601c0e4](https://github.com/erwins-enkel/shepherd/commit/601c0e460ed0908283d86f5368fab76f03d569a0))
+* **ui:** explain epic start controls on hover ([#1548](https://github.com/erwins-enkel/shepherd/issues/1548)) ([08d5ed1](https://github.com/erwins-enkel/shepherd/commit/08d5ed1f5d749438143024e66b1ad078676379a3))
+* **ui:** hide Codex usage in CLI picker when Codex absent ([#1508](https://github.com/erwins-enkel/shepherd/issues/1508)) ([aea9d7b](https://github.com/erwins-enkel/shepherd/commit/aea9d7bf74824c7aba36707b02b74d5a0a516062))
+* **ui:** keep Up Next header on one line (no sort ⇅ wrap) ([#1523](https://github.com/erwins-enkel/shepherd/issues/1523)) ([c6802b1](https://github.com/erwins-enkel/shepherd/commit/c6802b12569cba5915af8048a1fd2ddfb1142cf5))
+* **ui:** open top epic groups by default ([#1549](https://github.com/erwins-enkel/shepherd/issues/1549)) ([6a044b5](https://github.com/erwins-enkel/shepherd/commit/6a044b5e4cbf5f6d3731cc99244597bb665949d2))
+* **ui:** pulse ready plan gate badge ([#1514](https://github.com/erwins-enkel/shepherd/issues/1514)) ([8423282](https://github.com/erwins-enkel/shepherd/commit/84232825d919ad572e124598a145c6612903cf87))
+* **ui:** show both usage windows in remaining-room gauge ([#1589](https://github.com/erwins-enkel/shepherd/issues/1589)) ([388556e](https://github.com/erwins-enkel/shepherd/commit/388556e78187066b33edecba5c081b8e0720b53c))
+* **ui:** silence Svelte 5 non-reactive/local-state warnings ([#1546](https://github.com/erwins-enkel/shepherd/issues/1546)) ([b538c72](https://github.com/erwins-enkel/shepherd/commit/b538c72e9f20dc3242c12fb32bef0226de1a6d17))
+* **ui:** surface stalled plan actions ([#1524](https://github.com/erwins-enkel/shepherd/issues/1524)) ([77b9f02](https://github.com/erwins-enkel/shepherd/commit/77b9f0253f354366aaf6dd856120256d9e368511))
+
+
+### Code Refactoring
+
+* **ui:** optimize the two mobile session tab bars ([#1564](https://github.com/erwins-enkel/shepherd/issues/1564)) ([552fe37](https://github.com/erwins-enkel/shepherd/commit/552fe37c1202c16c1a79253dd17fb07f6e80c110))
+* **ui:** remove all view mode; focus is the sole view ([#1557](https://github.com/erwins-enkel/shepherd/issues/1557)) ([950c0b8](https://github.com/erwins-enkel/shepherd/commit/950c0b8e541df93421a977eebbd5b805c62d6fd5))
+
+
+### Documentation
+
+* **design:** permit 6px on interactive controls within a chip row ([#1540](https://github.com/erwins-enkel/shepherd/issues/1540)) ([#1541](https://github.com/erwins-enkel/shepherd/issues/1541)) ([fc15aea](https://github.com/erwins-enkel/shepherd/commit/fc15aeaee5a9c6f4cb649c45d7434e0d9fdb742e))
+* **design:** permit 6px semantically-accented status chips ([#1537](https://github.com/erwins-enkel/shepherd/issues/1537)) ([#1539](https://github.com/erwins-enkel/shepherd/issues/1539)) ([c966e43](https://github.com/erwins-enkel/shepherd/commit/c966e4382535082da97b5ddab5a7927890c7a78d))
+* **readme:** add marketing screenshot ([#1552](https://github.com/erwins-enkel/shepherd/issues/1552)) ([2be7f83](https://github.com/erwins-enkel/shepherd/commit/2be7f83a1698ac5293be149ee9b8eaca0c431fc9))
+* sync docs to recent source changes ([#1556](https://github.com/erwins-enkel/shepherd/issues/1556)) ([75eef20](https://github.com/erwins-enkel/shepherd/commit/75eef20f70f7e76ced96fe73b1614e3c2173b971))
+
 ## [1.42.0](https://github.com/erwins-enkel/shepherd/compare/v1.41.0...v1.42.0) (2026-07-06)
 
 
